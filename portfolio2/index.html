@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edzel Domingo | Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen">
+        <div class="loading-spinner">
+            <div class="spinner-circle"></div>
+            <div class="spinner-text">Loading...</div>
+        </div>
+    </div>
+
+    <!-- Cursor Effects -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Header -->
+    <header class="header">
+        <a href="#" class="logo animate__animated animate__fadeIn">ed.dev</a>
+        <i class='bx bx-menu' id="menu-icon"></i>
+
+        <nav class="navbar">
+            <a href="#home" class="active nav-link">Home</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#services" class="nav-link">Services</a>
+            <a href="#portfolio" class="nav-link">Projects</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+        
+        <button class="theme-toggle" id="theme-toggle">
+            <i class="fas fa-moon"></i>
+        </button>
+    </header>
+
+    <!-- Home Section -->
+    <section class="home" id="home">
+        <div class="home-content">
+            <h3 class="animate__animated animate__fadeInUp animate__delay-1s">Hello, It's me</h3>
+            <h1 class="animate__animated animate__fadeInUp animate__delay-1-5s">Edzel Domingo</h1>
+            <h3 class="animate__animated animate__fadeInUp animate__delay-2s">And I'm a <span class="multiple-text"></span></h3>
+            <p class="animate__animated animate__fadeInUp animate__delay-2-5s">I'm a passionate 3rd year IT student at Binangonan Catholic College, dedicated to crafting beautiful and functional web experiences. My journey in web development is driven by curiosity and a relentless pursuit of knowledge.</p>
+            <div class="social-media animate__animated animate__fadeInUp animate__delay-3s">
+                <a href="#" class="social-icon"><i class='bx bxl-facebook'></i></a>
+                <a href="#" class="social-icon"><i class='bx bxl-instagram'></i></a>
+                <a href="#" class="social-icon"><i class='bx bxl-twitter'></i></a>
+                <a href="#" class="social-icon"><i class='bx bxl-github'></i></a>
+            </div>
+            <a href="#contact" class="btn animate__animated animate__fadeInUp animate__delay-3-5s pulse">Let's Connect</a>
+        </div>
+        <div class="home-img">
+            <div class="image-container">
+                <img src="he.png" alt="Edzel Domingo" class="profile-image">
+                <div class="image-border"></div>
+                <div class="image-glow"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-img">
+            <div class="image-container">
+                <img src="he.png" alt="Edzel Domingo" class="profile-image">
+                <div class="image-border"></div>
+                <div class="image-glow"></div>
+            </div>
+        </div>
+
+        <div class="about-content">
+            <h2 class="heading">About <span>Me</span></h2>
+            <h3>Web Developer & Programmer</h3>
+            <p>As an IT student, I thrive in the dynamic intersection of creativity and logic. My days are filled with solving complex problems, learning new technologies, and turning ideas into functional digital solutions. I believe in continuous growth and pushing the boundaries of what I can create.</p>
+            <div class="skills-container">
+                <div class="skill-item">
+                    <div class="skill-name">HTML/CSS/JS</div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="90%"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-name">PHP</div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="50%"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-name">C++</div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="70%"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-name">VISUAL BASIC.NET</div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="80%"></div>
+                    </div>
+                </div>
+            </div>
+            <a href="#" class="btn">Download CV</a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <h2 class="heading">My <span>Services</span></h2>
+
+        <div class="services-container">
+            <div class="services-box">
+                <div class="service-icon">
+                    <i class='bx bx-code-alt'></i>
+                </div>
+                <h3>Web Development</h3>
+                <p>Custom website development tailored to your needs, from simple landing pages to complex web applications, built with clean, efficient code.</p>
+                <a href="#" class="btn service-btn">Read More</a>
+                <div class="service-wave"></div>
+            </div>
+            <div class="services-box">
+                <div class="service-icon">
+                    <i class='bx bxs-paint'></i>
+                </div>
+                <h3>UI/UX Design</h3>
+                <p>Beautiful, intuitive interfaces designed with user experience in mind, ensuring your digital products are both functional and delightful to use.</p>
+                <a href="#" class="btn service-btn">Read More</a>
+                <div class="service-wave"></div>
+            </div>
+            <div class="services-box">
+                <div class="service-icon">
+                    <i class='bx bx-mobile-alt'></i>
+                </div>
+                <h3>Responsive Design</h3>
+                <p>Websites that look and function perfectly on any device, from desktop computers to smartphones, with seamless user experiences.</p>
+                <a href="#" class="btn service-btn">Read More</a>
+                <div class="service-wave"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio" id="portfolio">
+        <h2 class="heading">My <span>Projects</span></h2>
+        <div class="portfolio-container">
+            <div class="portfolio-box">
+                <img src="portfolio1.jpg" alt="Web Design Project">
+                <div class="portfolio-layer">
+                    <h4>Web Design</h4>
+                    <p>A modern, responsive website design with intuitive navigation and engaging visuals.</p>
+                    <a href="#"><i class='bx bx-link-external'></i></a>
+                </div>
+                <div class="portfolio-tags">
+                    <span>HTML/CSS</span>
+                    <span>JavaScript</span>
+                </div>
+            </div>
+            <div class="portfolio-box">
+                <img src="portfolio2.jpg" alt="Application Development">
+                <div class="portfolio-layer">
+                    <h4>Web Application</h4>
+                    <p>A full-featured web application with database integration and user authentication.</p>
+                    <a href="#"><i class='bx bx-link-external'></i></a>
+                </div>
+                <div class="portfolio-tags">
+                    <span>PHP</span>
+                    <span>MySQL</span>
+                </div>
+            </div>
+            <div class="portfolio-box">
+                <img src="portfolio3.jpg" alt="E-commerce Site">
+                <div class="portfolio-layer">
+                    <h4>E-commerce Platform</h4>
+                    <p>An online store with product catalog, shopping cart, and secure checkout.</p>
+                    <a href="#"><i class='bx bx-link-external'></i></a>
+                </div>
+                <div class="portfolio-tags">
+                    <span>React</span>
+                    <span>Node.js</span>
+                </div>
+            </div>
+            <div class="portfolio-box">
+                <img src="portfolio4.jpg" alt="Mobile App UI">
+                <div class="portfolio-layer">
+                    <h4>Mobile App UI</h4>
+                    <p>A sleek mobile application interface designed for optimal user experience.</p>
+                    <a href="#"><i class='bx bx-link-external'></i></a>
+                </div>
+                <div class="portfolio-tags">
+                    <span>Figma</span>
+                    <span>UI/UX</span>
+                </div>
+            </div>
+            <div class="portfolio-box">
+                <img src="portfolio5.jpg" alt="Point of Sale System">
+                <div class="portfolio-layer">
+                    <h4>POS System</h4>
+                    <p>A complete point of sale solution for retail businesses with inventory management.</p>
+                    <a href="#"><i class='bx bx-link-external'></i></a>
+                </div>
+                <div class="portfolio-tags">
+                    <span>Java</span>
+                    <span>SQLite</span>
+                </div>
+            </div>
+            <div class="portfolio-box">
+                <img src="portfolio6.jpg" alt="Personal Portfolio">
+                <div class="portfolio-layer">
+                    <h4>Portfolio Website</h4>
+                    <p>A showcase of creative work with smooth animations and responsive design.</p>
+                    <a href="#"><i class='bx bx-link-external'></i></a>
+                </div>
+                <div class="portfolio-tags">
+                    <span>HTML/CSS</span>
+                    <span>JavaScript</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <h2 class="heading">Contact <span>Me!</span></h2>
+        <form action="#" class="contact-form">
+            <div class="input-box">
+                <div class="input-field">
+                    <input type="text" placeholder="Full Name" required>
+                    <i class='bx bx-user'></i>
+                </div>
+                <div class="input-field">
+                    <input type="email" placeholder="Email Address" required>
+                    <i class='bx bx-envelope'></i>
+                </div>
+            </div>
+            <div class="input-box">
+                <div class="input-field">
+                    <input type="number" placeholder="Mobile Number">
+                    <i class='bx bx-phone'></i>
+                </div>
+                <div class="input-field">
+                    <input type="text" placeholder="Email Subject" required>
+                    <i class='bx bx-message-alt-detail'></i>
+                </div>
+            </div>
+            <div class="textarea-field">
+                <textarea cols="30" rows="10" placeholder="Your Message" required></textarea>
+                <i class='bx bx-edit'></i>
+            </div>
+            <button type="submit" class="btn form-btn">Send Message <i class='bx bx-send'></i></button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-text">
+                <p>Copyright &copy; 2025 by Edzel Domingo | </p>
+            </div>
+            <div class="footer-social">
+                <a href="#" class="social-icon"><i class='bx bxl-facebook'></i></a>
+                <a href="#" class="social-icon"><i class='bx bxl-instagram'></i></a>
+                <a href="#" class="social-icon"><i class='bx bxl-twitter'></i></a>
+                <a href="#" class="social-icon"><i class='bx bxl-github'></i></a>
+            </div>
+            <div class="footer-iconTop">
+                <a href="#home" class="back-to-top"><i class='bx bx-up-arrow-alt'></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Confetti Effect Container -->
+    <div id="confetti-container"></div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
